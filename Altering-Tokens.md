@@ -36,9 +36,3 @@
 **Examples:** <br>
 ``(Tokens) > Nuke_Privileges 27015`` <br>
 ``(Tokens) > Nuke_Privileges powershell``
-
-## RevertToSelf
-**Mandatory Parameters:** -<br>
-**Optional Parameters:** -<br>
-**Examples:** <br/>
-``(Tokens) > RevertToSelf``
