@@ -29,6 +29,12 @@
 ``(Tokens) > BypassUAC regedit.exe`` <br>
 ``(Tokens) > BypassUAC 1008 regedit.exe`` <br>
 
+## WhoAmI
+**Mandatory Parameters:** - <br/>
+**Optional Parameters:** - <br/>
+**Examples:** <br/>
+``(Tokens) > WhoAmI``
+
 ## RevertToSelf
 **Mandatory Parameters:** -<br>
 **Optional Parameters:** -<br>
