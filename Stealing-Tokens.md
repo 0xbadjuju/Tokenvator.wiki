@@ -18,10 +18,17 @@
 **Mandatory Parameters:** Process ID or Process Name<br>
 **Optional Parameters:** Command<br>
 **Examples:** <br>
-``(Tokens) > StealToken 1008`` <br>
-``(Tokens) > StealToken calc regedit.exe``<br>
-``(Tokens) > StealToken 1008 regedit.exe``
+``(Tokens) > Steal_Token 1008`` <br>
+``(Tokens) > Steal_Token calc regedit.exe``<br>
+``(Tokens) > Steal_Token 1008 regedit.exe``
   
+## Steal_Pipe_Token
+**Mandatory Parameters:** Pipe Name<br>
+**Optional Parameters:** Command<br>
+**Examples:** <br>
+``(Tokens) > Steal_Pipe_Token RandomPipeName`` <br>
+``(Tokens) > Steal_Pipe_Token RandomPipeName regedit.exe``<br>
+
 ## BypassUAC
 **Mandatory Parameters:** Command <br>
 **Optional Parameters:** Process ID <br>
