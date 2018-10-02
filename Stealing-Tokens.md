@@ -42,6 +42,12 @@
 **Examples:** <br/>
 ``(Tokens) > WhoAmI``
 
+## Info
+**Mandatory Parameters:** - <br/>
+**Optional Parameters:** - <br/>
+**Examples:** <br/>
+``(Tokens) > Info``
+
 ## RevertToSelf
 **Mandatory Parameters:** -<br>
 **Optional Parameters:** -<br>
