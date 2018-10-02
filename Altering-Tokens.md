@@ -5,7 +5,7 @@
 ``(Tokens) > List_Privileges`` <br>
 ``(Tokens) > List_Privileges 27015`` <br>
 ``(Tokens) > List_Privileges powershell``
-  
+
 ## Enable_Privilege
 **Mandatory Parameters:** Privilege <br>
 **Optional Parameters:** Process ID <br>
@@ -36,3 +36,9 @@
 **Examples:** <br>
 ``(Tokens) > Nuke_Privileges 27015`` <br>
 ``(Tokens) > Nuke_Privileges powershell``
+
+## RevertToSelf
+**Mandatory Parameters:** -<br>
+**Optional Parameters:** -<br>
+**Examples:** <br/>
+``(Tokens) > RevertToSelf``
