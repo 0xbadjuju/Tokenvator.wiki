@@ -22,8 +22,8 @@
 **Examples:** <br/>
 ``(Tokens) > Find_User_Processes_WMI domain\user``
 
-## List_User_Sessions
+## Sessions
 **Parameters:** - <br>
 **Optional Parameters:** - <br>
 **Examples:** <br/>
-``(Tokens) > List_User_Sessions``
+``(Tokens) > Sessions``
