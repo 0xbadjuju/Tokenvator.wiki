@@ -15,3 +15,19 @@ Arguments Mode:
 ```
 C:\> tokenvator.exe steal_token 908 cmd.exe
 ```
+
+For basic usage see help command:<br>
+```
+(Tokens) > help
+```
+For context specific help, specify the command after help
+```
+(Tokens) > help Steal_Token
+Name                     Optional            Required
+----                     --------            --------
+Steal_Token              Command             ProcessID
+
+e.g. (Tokens)> Steal_Token 2180 | Steal_Token 2180 cmd.exe
+```
+Note: Any unknown command will trigger the help menu<br>
+### More detailed information for each command can be found in this wiki
