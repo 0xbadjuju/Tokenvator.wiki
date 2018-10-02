@@ -28,3 +28,9 @@
 **Examples:** <br>
 ``(Tokens) > BypassUAC regedit.exe`` <br>
 ``(Tokens) > BypassUAC 1008 regedit.exe`` <br>
+
+## RevertToSelf
+**Mandatory Parameters:** -<br>
+**Optional Parameters:** -<br>
+**Examples:** <br/>
+``(Tokens) > RevertToSelf``
