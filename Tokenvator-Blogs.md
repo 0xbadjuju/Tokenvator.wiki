@@ -1,2 +1,2 @@
-[Release 1](https://blog.netspi.com/tokenvator-a-tool-to-elevate-privilege-using-windows-tokens/)<br>
-[Release 2](https://blog.netspi.com/tokenvator-release-2/)
+[Tokenvator: A Tool to Elevate Privilege using Windows Tokens(https://blog.netspi.com/tokenvator-a-tool-to-elevate-privilege-using-windows-tokens/)<br>
+[Tokenvator: Release 2](https://blog.netspi.com/tokenvator-release-2/)
