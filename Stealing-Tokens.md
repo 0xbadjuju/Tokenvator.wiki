@@ -17,7 +17,7 @@ CreateNamedPipeA, ConnectNamedPipe, OpenSCManager, CreateService, OpenService, S
 _Create Process_<br>
 DuplicateTokenEx, CreateProcessWithLogonW | CreateProcessWithTokenW <br>
 
-_Impersonate Only_<br>
+_Impersonate_<br>
 DuplicateTokenEx, ImpersonateLoggedOnUser <br>
 
 ## GetTrustedInstaller
@@ -32,7 +32,7 @@ DuplicateTokenEx, ImpersonateLoggedOnUser <br>
 _Create Process_<br>
 CreateProcessWithLogonW | CreateProcessWithTokenW <br>
 
-_Impersonate Only_<br>
+_Impersonate_<br>
 ImpersonateLoggedOnUser <br>
 
   
@@ -49,7 +49,7 @@ ImpersonateLoggedOnUser <br>
 _Create Process_<br>
 CreateProcessWithLogonW | CreateProcessWithTokenW <br>
 
-_Impersonate Only_<br>
+_Impersonate_<br>
 ImpersonateLoggedOnUser <br>
   
 ## Steal_Pipe_Token
@@ -64,7 +64,7 @@ ImpersonateLoggedOnUser <br>
 _Create Process_<br>
 CreateProcessWithLogonW | CreateProcessWithTokenW <br>
 
-_Impersonate Only_<br>
+_Impersonate_<br>
 ImpersonateLoggedOnUser <br>
 
 ## BypassUAC
