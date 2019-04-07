@@ -21,7 +21,7 @@ _Impersonate_<br>
 DuplicateTokenEx, ImpersonateLoggedOnUser <br>
 
 ## GetTrustedInstaller
-**Synopsis:** Automatically steal a SYSTEM with the TRUSTED INSTALLER group token, optionally start a new process with it<br>
+**Synopsis:** Automatically steal a SYSTEM token with the TRUSTED INSTALLER group token, optionally start a new process with it<br>
 **Mandatory Parameters:** - <br>
 **Optional Parameters:** Command <br>
 **Examples:** <br/>
