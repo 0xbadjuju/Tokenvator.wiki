@@ -3,7 +3,7 @@
 **Parameters:** Command <br>
 **Optional Parameters:** -<br>
 **Examples:** <br/>
-``(Tokens) > Run cmd.exe``<br>
+``(Tokens) > Run /Command:cmd.exe``<br>
 **P/Invokes:** -
 
 ## RunPowerShell
@@ -11,5 +11,5 @@
 **Parameters:** Command <br>
 **Optional Parameters:** -<br>
 **Examples:** <br/>
-``(Tokens) > RunPowerShell $env:ComputerName``<br>
+``(Tokens) > RunPowerShell /Command:$env:ComputerName``<br>
 **P/Invokes:** -
