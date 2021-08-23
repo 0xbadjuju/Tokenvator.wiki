@@ -4,8 +4,8 @@
 **Optional Parameters:** Process ID <br>
 **Examples:** <br>
 ``(Tokens) > List_Privileges`` <br>
-``(Tokens) > List_Privileges 27015`` <br>
-``(Tokens) > List_Privileges powershell``<br>
+``(Tokens) > List_Privileges /Process:27015`` <br>
+``(Tokens) > List_Privileges /Process:powershell``<br>
 **P/Invokes:** OpenProcess | GetCurrentProcess, OpenProcessToken, CloseHandle, GetTokenInformation, LookupPrivilegeName, PrivilegeCheck
 
 ## Enable_Privilege
@@ -13,9 +13,9 @@
 **Mandatory Parameters:** Privilege <br>
 **Optional Parameters:** Process ID <br>
 **Examples:** <br>
-``(Tokens) > Enable_Privilege SeSecurityPrivilege`` <br>
-``(Tokens) > Enable_Privilege 27015 SeSecurityPrivilege`` <br>
-``(Tokens) > Enable_Privilege powershell SeSecurityPrivilege``<br>
+``(Tokens) > Enable_Privilege /Privilege:SeSecurityPrivilege`` <br>
+``(Tokens) > Enable_Privilege /Process:27015 /Privilege:SeSecurityPrivilege`` <br>
+``(Tokens) > Enable_Privilege /Process:powershell /Privilege:SeSecurityPrivilege``<br>
 **P/Invokes:** OpenProcess | GetCurrentProcess, OpenProcessToken, CloseHandle, LookupPrivilegeValue, AdjustTokenPrivileges
 
 ## Disable_Privilege
@@ -23,9 +23,9 @@
 **Mandatory Parameters:** Privilege <br>
 **Optional Parameters:** Process ID <br>
 **Examples:** <br>
-``(Tokens) > Disable_Privilege SeSecurityPrivilege`` <br>
-``(Tokens) > Disable_Privilege 27015 SeSecurityPrivilege`` <br>
-``(Tokens) > Disable_Privilege powershell SeSecurityPrivilege``<br>
+``(Tokens) > Disable_Privilege /Privilege:SeSecurityPrivilege`` <br>
+``(Tokens) > Disable_Privilege /Process:27015 /Privilege:SeSecurityPrivilege`` <br>
+``(Tokens) > Disable_Privilege /Process:powershell /Privilege:SeSecurityPrivilege``<br>
 **P/Invokes:** OpenProcess | GetCurrentProcess, OpenProcessToken, CloseHandle, LookupPrivilegeValue, AdjustTokenPrivileges
 
 ## Remove_Privilege
@@ -33,9 +33,9 @@
 **Mandatory Parameters:** Privilege <br>
 **Optional Parameters:** Process ID <br>
 **Examples:** <br>
-``(Tokens) > Remove_Privilege SeSecurityPrivilege`` <br>
-``(Tokens) > Remove_Privilege 27015 SeSecurityPrivilege`` <br>
-``(Tokens) > Remove_Privilege powershell SeSecurityPrivilege``<br>
+``(Tokens) > Remove_Privilege /Privilege:SeSecurityPrivilege`` <br>
+``(Tokens) > Remove_Privilege /Process:27015 /Privilege:SeSecurityPrivilege`` <br>
+``(Tokens) > Remove_Privilege /Process:powershell /Privilege:SeSecurityPrivilege``<br>
 **P/Invokes:** OpenProcess | GetCurrentProcess, OpenProcessToken, CloseHandle, LookupPrivilegeValue, AdjustTokenPrivileges
 
 ## Nuke_Privileges
@@ -43,6 +43,6 @@
 **Mandatory Parameters:** Process ID <br>
 **Optional Parameters:** - <br>
 **Examples:** <br>
-``(Tokens) > Nuke_Privileges 27015`` <br>
-``(Tokens) > Nuke_Privileges powershell``<br>
+``(Tokens) > Nuke_Privileges /Process:27015`` <br>
+``(Tokens) > Nuke_Privileges /Process:powershell``<br>
 **P/Invokes:** OpenProcess | GetCurrentProcess, OpenProcessToken, CloseHandle, LookupPrivilegeValue, AdjustTokenPrivileges, PrivilegeCheck
