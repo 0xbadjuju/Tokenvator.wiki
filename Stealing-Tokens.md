@@ -4,9 +4,7 @@
 **Optional Parameters:** Process ID, Command <br>
 **Examples:** <br/>
 ``(Tokens) > GetSystem ``<br>
-``(Tokens) > GetSystem regedit.exe``<br>
-``(Tokens) > GetSystem 504``<br>
-``(Tokens) > GetSystem 504 regedit.exe``<br>
+``(Tokens) > GetSystem /Command:regedit.exe``<br>
 **P/Invokes:** <br>
 _SeDebugPrivilege Available:_<br>
 OpenProcessToken, LookupPrivilegeValue, AdjustTokenPrivileges, OpenProcess, OpenProcessToken, CloseHandle, GetTokenInformation, LsaGetLogonSessionData <br>
@@ -26,7 +24,7 @@ DuplicateTokenEx, ImpersonateLoggedOnUser <br>
 **Optional Parameters:** Command <br>
 **Examples:** <br/>
 ``(Tokens) > GetTrustedInstaller`` <br/>
-``(Tokens) > GetTrustedInstaller regedit.exe`` <br>
+``(Tokens) > GetTrustedInstaller /Command:regedit.exe`` <br>
 **P/Invokes:** OpenProcess, OpenProcessToken, CloseHandle, DuplicateTokenEx
 
 _Create Process_<br>
@@ -41,9 +39,9 @@ ImpersonateLoggedOnUser <br>
 **Mandatory Parameters:** Process ID or Process Name<br>
 **Optional Parameters:** Command<br>
 **Examples:** <br>
-``(Tokens) > Steal_Token 1008`` <br>
-``(Tokens) > Steal_Token calc regedit.exe``<br>
-``(Tokens) > Steal_Token 1008 regedit.exe``<br>
+``(Tokens) > Steal_Token /Process:1008`` <br>
+``(Tokens) > Steal_Token /Process:calc /Command:regedit.exe``<br>
+``(Tokens) > Steal_Token /Process:1008 /Command:regedit.exe``<br>
 **P/Invokes:** OpenProcessToken, LookupPrivilegeValue, AdjustTokenPrivileges, OpenProcess, OpenProcessToken, CloseHandle, DuplicateTokenEx
 
 _Create Process_<br>
@@ -57,8 +55,8 @@ ImpersonateLoggedOnUser <br>
 **Mandatory Parameters:** Pipe Name<br>
 **Optional Parameters:** Command<br>
 **Examples:** <br>
-``(Tokens) > Steal_Pipe_Token RandomPipeName`` <br>
-``(Tokens) > Steal_Pipe_Token RandomPipeName regedit.exe``<br>
+``(Tokens) > Steal_Pipe_Token /PipeName:RandomPipeName`` <br>
+``(Tokens) > Steal_Pipe_Token /PipeName:RandomPipeName /Command:regedit.exe``<br>
 **P/Invokes:** CreateNamedPipeA, ConnectNamedPipe, ReadFile, ImpersonateNamedPipeClient, OpenThreadToken, NtDuplicateToken, DisconnectNamedPipe, CloseHandle
 
 _Create Process_<br>
@@ -67,7 +65,7 @@ CreateProcessWithLogonW | CreateProcessWithTokenW <br>
 _Impersonate_<br>
 ImpersonateLoggedOnUser <br>
 
-## BypassUAC
+## BypassUAC - Depracated
 **Synopsis:** Bypasses UAC via stealing the token from a high integrity process owned by the current user<br>
 **Mandatory Parameters:** Command <br>
 **Optional Parameters:** Process ID <br>
@@ -90,6 +88,7 @@ ImpersonateLoggedOnUser <br>
 **Optional Parameters:** - <br/>
 **Examples:** <br/>
 ``(Tokens) > Info``<br>
+``(Tokens) > Info /all``<br>
 **P/Invokes:** GetCurrentProcess | OpenProcess, OpenProcessToken, GetTokenInformation, ConvertSidToStringSid
 
 ## RevertToSelf
