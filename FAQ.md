@@ -18,3 +18,7 @@ C:\> tokenvator.exe
 ```
 (Tokens) > Logon_User /Username:networkservice /Command:cmd.exe
 ```
+or
+```
+(Tokens) > Logon_User /Username:localservice /Command:cmd.exe
+```
