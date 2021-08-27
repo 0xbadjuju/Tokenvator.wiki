@@ -1,5 +1,14 @@
 ## Welcome to the Tokenvator FAQ Section!
 
+### Getting a TrustedInstaller Prompt
+```
+GetTrustedInstaller /command:cmd.exe
+```
+or 
+```
+GetTrustedInstaller /command:cmd.exe /Legacy
+```
+
 ### Getting a LocalService/NetworkService Prompt
 1. Change your working directory to a world readable location.
 ```
