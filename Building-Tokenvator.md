@@ -8,7 +8,7 @@ On Windows 10 the project can be easily build with the following command:
 
 It is also possible to selectively build a single target:
 
-> C:\Users\badjuju\Documents\GitHub\Tokenvator>C:\Windows\Microsoft.NET\Framework64\v4.0.30319\msbuild.exe Tokenvator/Tokenvator.csproj /p:Platform="x64" /p:Configuration="Release-Net45
+> C:\Users\badjuju\Documents\GitHub\Tokenvator>C:\Windows\Microsoft.NET\Framework64\v4.0.30319\msbuild.exe Tokenvator/Tokenvator.csproj /p:Platform="x64" /p:Configuration="Release-Net45"
 
 ### Visual Studio
 
