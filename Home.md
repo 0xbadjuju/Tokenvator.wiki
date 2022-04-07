@@ -8,12 +8,12 @@ This tool has two methods of operation - interactive and argument modes
 Interactive Mode: <br/>
 ```
 C:\> tokenvator.exe
-(Tokens) > steal_token 908 cmd.exe
+(Tokens) > steal_token /process:908 /command:cmd.exe
 ```
 
 Arguments Mode:
 ```
-C:\> tokenvator.exe steal_token 908 cmd.exe
+C:\> tokenvator.exe steal_token /process:908 /command:cmd.exe
 ```
 
 For basic usage see help command:<br>
@@ -27,7 +27,7 @@ Name                     Optional            Required
 ----                     --------            --------
 Steal_Token              Command             ProcessID
 
-e.g. (Tokens)> Steal_Token 2180 | Steal_Token 2180 cmd.exe
+e.g. (Tokens)> Steal_Token /process:2180 or Steal_Token /process:2180 /command:cmd.exe
 ```
 Note: Any unknown command will trigger the help menu<br>
 ### More detailed information for each command can be found in this wiki
