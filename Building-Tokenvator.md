@@ -1,3 +1,5 @@
+Tokenvator development now only supports x64 builds
+
 ###  MSBuild
 
 The simplest way to build Tokenvator is via msbuild. This is included as part of the .Net Framework. Included in the repository is an MSBuild script which will by default build all solution targets. 
